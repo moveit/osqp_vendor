@@ -6,7 +6,8 @@
   <description>
     Wrapper around osqp that ships with a CMake module
   </description>
-  <maintainer email="esteve.fernandez@autoware.org">Esteve Fernandez</maintainer>
+  <maintainer email="Rauch.Christian@gmx.de">Christian Rauch</maintainer>
+  <maintainer email="nathanbrooks@picknik.ai">Nathan Brooks</maintainer>
   <license>Apache License 2.0</license>
 
   <url type="website">https://github.com/osqp/osqp</url>
