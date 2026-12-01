@@ -14,4 +14,4 @@
 
 # copied from osqp_vendor/osqp_vendor-extras.cmake
 
-list(APPEND osqp_vendor_TARGETS osqp)
+list(APPEND osqp_vendor_TARGETS osqp::osqp)
